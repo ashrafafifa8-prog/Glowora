@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.nav-link {
+  font-size: 14px;
+  color: #593D46;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #B57980;
+}
